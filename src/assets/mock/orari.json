@@ -1,0 +1,70 @@
+{
+  "orariGenerali": {
+    "lunedi": "6:30–23:00",
+    "martedi": "6:30–23:00",
+    "mercoledi": "6:30–23:00",
+    "giovedi": "6:30–23:00",
+    "venerdi": "6:30–23:00",
+    "sabato": "8:00–21:00",
+    "domenica": "8:00–21:00",
+    "festivita": "9:00–18:00"
+  },
+  "orariPerAttivita": [
+    {
+      "attivitaId": "palestra",
+      "nome": "Palestra Cardio & Pesi",
+      "schedaOraria": [
+        { "giorno": "Lunedì – Venerdì", "orario": "6:30–23:00", "note": "Accesso libero, no prenotazione" },
+        { "giorno": "Sabato", "orario": "8:00–21:00", "note": "Accesso libero" },
+        { "giorno": "Domenica", "orario": "8:00–21:00", "note": "Accesso libero" }
+      ]
+    },
+    {
+      "attivitaId": "piscina",
+      "nome": "Piscina",
+      "schedaOraria": [
+        { "giorno": "Lunedì – Venerdì", "orario": "6:30–8:30", "note": "Nuoto libero mattina (corsie veloci)" },
+        { "giorno": "Lunedì – Venerdì", "orario": "10:00–12:00", "note": "Acquagym 10:00 + nuoto libero" },
+        { "giorno": "Lunedì – Venerdì", "orario": "14:00–16:00", "note": "Corsi bambini e adulti" },
+        { "giorno": "Lunedì – Venerdì", "orario": "17:00–20:30", "note": "Nuoto libero + corsie agonismo" },
+        { "giorno": "Sabato", "orario": "8:00–13:00", "note": "Nuoto libero famiglia" },
+        { "giorno": "Sabato", "orario": "15:00–19:00", "note": "Corsi e nuoto libero" },
+        { "giorno": "Domenica", "orario": "9:00–13:00", "note": "Nuoto libero famiglia" }
+      ]
+    },
+    {
+      "attivitaId": "spinning",
+      "nome": "Spinning Room",
+      "schedaOraria": [
+        { "giorno": "Lunedì", "orario": "7:00 / 12:30 / 18:30 / 20:00", "note": "4 sessioni da 45 min" },
+        { "giorno": "Martedì", "orario": "7:00 / 12:30 / 18:30", "note": "3 sessioni" },
+        { "giorno": "Mercoledì", "orario": "7:00 / 12:30 / 18:30 / 20:00", "note": "4 sessioni" },
+        { "giorno": "Giovedì", "orario": "7:00 / 12:30 / 18:30", "note": "3 sessioni" },
+        { "giorno": "Venerdì", "orario": "7:00 / 12:30 / 18:30 / 20:00", "note": "Venerdì sera: sessione speciale DJ set" },
+        { "giorno": "Sabato", "orario": "9:00 / 10:30", "note": "2 sessioni" },
+        { "giorno": "Domenica", "orario": "10:00", "note": "1 sessione" }
+      ]
+    },
+    {
+      "attivitaId": "yoga-pilates",
+      "nome": "Yoga & Pilates",
+      "schedaOraria": [
+        { "giorno": "Lunedì", "orario": "8:00 Pilates / 19:00 Hatha Yoga", "note": "" },
+        { "giorno": "Martedì", "orario": "10:00 Yin Yoga / 20:00 Vinyasa", "note": "" },
+        { "giorno": "Mercoledì", "orario": "8:00 Pilates / 19:00 Yoga per sportivi", "note": "" },
+        { "giorno": "Giovedì", "orario": "10:00 Hatha Yoga / 20:00 Pilates", "note": "" },
+        { "giorno": "Venerdì", "orario": "8:00 Vinyasa / 19:00 Yin Yoga", "note": "" },
+        { "giorno": "Sabato", "orario": "9:00 Pilates / 10:30 Yoga", "note": "Classi extra weekend" },
+        { "giorno": "Domenica", "orario": "10:00 Yoga mattutino", "note": "" }
+      ]
+    },
+    {
+      "attivitaId": "campi",
+      "nome": "Campi (Tennis, Padel, Calcio 5, Basket)",
+      "schedaOraria": [
+        { "giorno": "Lunedì – Venerdì", "orario": "8:00–23:00", "note": "Prenotazione richiesta, orizzonte 7gg" },
+        { "giorno": "Sabato – Domenica", "orario": "8:00–21:00", "note": "Prenotazione richiesta" }
+      ]
+    }
+  ]
+}

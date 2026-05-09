@@ -1,0 +1,44 @@
+{
+  "faq": [
+    {
+      "domanda": "Posso provare il centro prima di abbonarmi?",
+      "risposta": "Sì. La prima visita guidata al centro è completamente gratuita. Puoi prenotare il tour tramite il form online nella pagina Prenota oppure chiamando la reception allo 051 742 0180. Al termine della visita puoi acquistare un Daily Pass (€18) per testare le strutture prima di scegliere il piano più adatto."
+    },
+    {
+      "domanda": "È richiesto il certificato medico per iscriversi?",
+      "risposta": "Per le attività sportive non agonistiche (palestra, piscina libera, yoga, pilates, spinning) è sufficiente il certificato medico non agonistico, rilasciato dal medico di base o da uno specialista. Per l'accesso alle corsie agonistiche della piscina e per partecipare ai tornei interni è richiesto il certificato medico agonistico rilasciato da un medico sportivo autorizzato."
+    },
+    {
+      "domanda": "Posso sospendere l'abbonamento in caso di infortunio o vacanza?",
+      "risposta": "Sì. Il piano Open consente sospensioni fino a 30 giorni all'anno su richiesta scritta (anche via email). I piani Fitness Only e Aqua consentono 20 giorni. Il piano Family permette fino a 40 giorni. La sospensione per motivi medici documentati non è conteggiata nel limite annuale. Non sono ammesse sospensioni frazionate inferiori a 7 giorni."
+    },
+    {
+      "domanda": "Come funziona il Family Pass? I bambini piccoli entrano?",
+      "risposta": "Il piano Family copre fino a 4 persone dello stesso nucleo familiare, con accesso completo a tutte le attività incluse nel piano Open. I bambini da 0 a 10 anni entrano gratuitamente nella Kids Zone e nelle aree bambini della piscina (accompagnati da un adulto abbonato). Dai 6 anni possono frequentare i corsi di minibasket e nuoto compresi nel piano."
+    },
+    {
+      "domanda": "Come funziona il Daily Pass e il carnet da 10 ingressi?",
+      "risposta": "Il Daily Pass (€18) consente l'accesso in giornata a una struttura a scelta: palestra, piscina oppure una classe tra spinning, yoga e pilates. Il carnet da 10 ingressi (€100) non ha scadenza, è nominativo e può essere usato su più attività in giorni diversi. Acquistabile direttamente in reception con carta o contanti, o online tramite il sito."
+    },
+    {
+      "domanda": "Docce e asciugamani sono inclusi?",
+      "risposta": "Gli spogliatoi con docce calde sono inclusi in tutti i piani abbonamento e nel Daily Pass. Gli asciugamani da bagno non sono inclusi nell'abbonamento base ma sono disponibili a noleggio in reception a €1 a utilizzo oppure in abbonamento mensile a €8/mese. I soci Open e Family ricevono un asciugamano in omaggio all'iscrizione."
+    },
+    {
+      "domanda": "Quanti posti ci sono nel parcheggio e sono gratuiti?",
+      "risposta": "Il Polisport Center dispone di un parcheggio privato con 60 posti auto riservato ai soci, completamente gratuito durante l'orario di apertura del centro. Sono presenti 3 stalli per persone con disabilità e 5 colonnine per la ricarica di veicoli elettrici. Accesso tramite sbarra con tessera socio o codice ricevuto via SMS per gli ospiti."
+    },
+    {
+      "domanda": "C'è un servizio di baby parking durante l'allenamento?",
+      "risposta": "Sì. La Kids Zone è aperta dal lunedì al venerdì nelle fasce orarie 9:00–12:00 e 16:00–20:00, e il sabato dalle 9:00 alle 13:00. Il servizio è incluso per i soci Family (bambini 0–10 anni) e disponibile a €5/ora per i figli di soci con altri piani abbonamento. È necessaria la prenotazione con almeno 24 ore di anticipo."
+    },
+    {
+      "domanda": "Posso comprare ingressi singoli senza abbonamento (freelance)?",
+      "risposta": "Certamente. Oltre al Daily Pass standard (€18/giorno), sono disponibili pacchetti mirati: accesso solo piscina €12, classe yoga o spinning singola €10, campo padel o tennis 60 minuti €15 a campo. Il carnet da 10 ingressi misti (€100) è la soluzione più conveniente per chi frequenta 1–2 volte a settimana senza impegnarsi in un abbonamento mensile."
+    },
+    {
+      "domanda": "Qual è la policy di rimborso se recedo dall'abbonamento?",
+      "risposta": "Gli abbonamenti mensili non sono rimborsabili una volta iniziato il mese. Gli abbonamenti annuali prevedono rimborso proporzionale dalla data di recesso scritta, con trattenuta di €50 per spese amministrative, purché siano trascorsi almeno 3 mesi dall'attivazione. In caso di infortunio documentato che impedisca l'utilizzo per più di 60 giorni, l'abbonamento annuale viene rimborsato integralmente per la quota residua."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "staff": [
+    {
+      "id": 1,
+      "nome": "Andrea Romano",
+      "ruolo": "Direttore Sportivo",
+      "bio": "Andrea guida Polisport Center dal 2005, portando 25 anni di esperienza nel management sportivo maturati tra federazioni regionali e centri polisportivi di primo livello. Ha coordinato l'ampliamento della struttura nel 2015 e l'introduzione della sezione padel nel 2021. Docente al corso di Management Sportivo dell'Università di Bologna.",
+      "certificazioni": ["Laurea Scienze Motorie UNIBO", "CONI – Manager Sportivo III livello", "UEFA B License"],
+      "anniEsperienza": 25,
+      "specializzazioni": ["Management sportivo", "Pianificazione attività", "Sviluppo agonistico", "Relazioni con le federazioni"]
+    },
+    {
+      "id": 2,
+      "nome": "Federica Manzoni",
+      "ruolo": "Personal Trainer Senior",
+      "bio": "Federica è specializzata in body recomposition e preparazione atletica per sport di squadra. In 12 anni ha seguito oltre 300 clienti, con focus su protocolli di allenamento basati sull'analisi della composizione corporea. Collabora con atleti semiprofessionisti di calcio e basket della regione.",
+      "certificazioni": ["ISSA Certified Personal Trainer", "CONI – Preparatore atletico II livello", "FMS Level 2", "Precision Nutrition Coach"],
+      "anniEsperienza": 12,
+      "specializzazioni": ["Body recomposition", "Preparazione atletica", "Functional training", "Nutrizione sportiva"]
+    },
+    {
+      "id": 3,
+      "nome": "Luca Bertini",
+      "ruolo": "Personal Trainer & Spinning",
+      "bio": "Luca unisce la passione per il fitness alla competenza nel cycling indoor. Istruttore spinning certificato Technogym, progetta sessioni che integrano cardio HIIT e forza funzionale. Appassionato di ciclismo agonistico, partecipa a granfondo regionali e usa l'esperienza sul campo per portare in sala lezioni concrete.",
+      "certificazioni": ["ISSA CPT", "Technogym Cycling Instructor", "NASM Corrective Exercise Specialist"],
+      "anniEsperienza": 8,
+      "specializzazioni": ["Spinning indoor", "HIIT", "Cycling training", "Postura e mobilità"]
+    },
+    {
+      "id": 4,
+      "nome": "Valentina Corti",
+      "ruolo": "Istruttrice Nuoto FIN",
+      "bio": "Valentina è istruttrice FIN di II livello con esperienza nell'insegnamento a tutte le fasce di età, dai neonati (4 mesi) agli adulti over 65. Ha sviluppato il programma acquagym del centro, attualmente tra le attività più frequentate. In passato nuotatrice agonista nel circuito nazionale universitario.",
+      "certificazioni": ["FIN – Istruttore Nuoto II livello", "FIN – Salvamento acquatico", "Acquagym Instructor AASP", "BLS-D certificato"],
+      "anniEsperienza": 10,
+      "specializzazioni": ["Nuoto bambini", "Nuoto adulti", "Acquagym", "Riabilitazione in acqua"]
+    },
+    {
+      "id": 5,
+      "nome": "Marco Testa",
+      "ruolo": "Maestro di Tennis FIT",
+      "bio": "Marco è maestro di tennis di I categoria con esperienze nei circoli più importanti del Centro-Nord Italia. Ha formato decine di agonisti regionali e insegna metodologie avanzate per ogni livello. Responsabile della scuola tennis del centro, coordina i tornei interni e i campionati amatoriali della stagione.",
+      "certificazioni": ["FIT – Maestro I Categoria", "FIT – Tecnico Federale", "High Performance Coach FIT"],
+      "anniEsperienza": 18,
+      "specializzazioni": ["Tecnica avanzata", "Scuola tennis bambini", "Preparazione agonistica", "Coordinazione motoria"]
+    },
+    {
+      "id": 6,
+      "nome": "Giulia Neri",
+      "ruolo": "Maestro di Padel FIT",
+      "bio": "Giulia è uno dei volti emergenti del padel emiliano: giocatrice agonista di categoria P2, istruttrice FIT padel dal 2020. Ha costruito da zero la community padel del centro portando l'attività da 40 a oltre 200 tesserati in tre anni. Organizza tornei mensili misti e clinics tecnici aperti a tutti i livelli.",
+      "certificazioni": ["FIT – Istruttore Padel I livello", "FIT – Tecnico Padel", "Primo soccorso BLSD"],
+      "anniEsperienza": 6,
+      "specializzazioni": ["Tecnica padel", "Tornei e competizioni", "Padel femminile", "Coppia strategia"]
+    },
+    {
+      "id": 7,
+      "nome": "Sara Vitali",
+      "ruolo": "Insegnante Yoga & Pilates",
+      "bio": "Sara ha completato la formazione RYT-500 con Yoga Alliance a Mysore (India) e si specializza nell'integrazione di yoga e pilates per il recupero funzionale e la prevenzione degli infortuni sportivi. Le sue classi sono frequentate da atleti del centro che utilizzano il metodo come complemento all'allenamento principale.",
+      "certificazioni": ["RYT-500 Yoga Alliance International", "Pilates Mat e Studio BASI Pilates", "Mindfulness-Based Stress Reduction (MBSR)"],
+      "anniEsperienza": 9,
+      "specializzazioni": ["Hatha yoga", "Vinyasa", "Pilates mat", "Yoga per sportivi"]
+    },
+    {
+      "id": 8,
+      "nome": "Elena Ricci",
+      "ruolo": "Receptionist & Customer Care",
+      "bio": "Elena è il primo volto che ogni socio e visitatore incontra al Polisport Center. Con esperienza decennale nell'accoglienza in strutture sportive, gestisce prenotazioni, rinnovi abbonamenti e risoluzione dei problemi dei soci con professionalità e disponibilità. Parla fluentemente italiano, inglese e spagnolo.",
+      "certificazioni": ["Laurea Lingue e Comunicazione UNIBO", "GDPR Data Protection Officer", "Microsoft Office Specialist"],
+      "anniEsperienza": 10,
+      "specializzazioni": ["Customer care multilingue", "Gestione prenotazioni", "CRM sportivo", "GDPR compliance"]
+    }
+  ]
+}

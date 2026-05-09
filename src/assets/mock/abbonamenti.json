@@ -1,0 +1,101 @@
+{
+  "abbonamenti": [
+    {
+      "id": "open",
+      "nome": "Open",
+      "sottotitolo": "Accesso illimitato a tutto il centro",
+      "descrizione": "Il piano più completo: accesso illimitato a palestra, piscina, campi (soggetti a disponibilità), tutte le classi yoga/pilates/spinning, uso di spogliatoi, sauna e area relax. Ideale per chi vuole libertà totale senza limiti di orario o attività.",
+      "prezzoMensile": 120,
+      "prezzoAnnuale": 1080,
+      "scontoAnnuale": 25,
+      "tipoPrezzo": "persona",
+      "highlight": false,
+      "features": [
+        "Palestra cardio e pesi illimitata",
+        "Piscina: accesso libero + corsi inclusi",
+        "Campi tennis, padel, calcio a 5, basket",
+        "Classi yoga, pilates, spinning illimitate",
+        "Spogliatoi, docce, armadietti",
+        "Sauna e area relax",
+        "App prenotazioni inclusa",
+        "Sospensione fino a 30 gg/anno"
+      ]
+    },
+    {
+      "id": "fitness",
+      "nome": "Fitness Only",
+      "sottotitolo": "Palestra + Spinning",
+      "descrizione": "Accesso illimitato alla palestra cardio e pesi e a tutte le sessioni di spinning. Il piano perfetto per chi si concentra sul fitness in sala. Include spogliatoi e armadietti. Possibile upgrade al piano Open con supplemento mensile.",
+      "prezzoMensile": 65,
+      "prezzoAnnuale": 580,
+      "scontoAnnuale": 26,
+      "tipoPrezzo": "persona",
+      "highlight": false,
+      "features": [
+        "Palestra cardio e pesi illimitata",
+        "Classi spinning illimitate",
+        "Spogliatoi, docce, armadietti",
+        "App prenotazioni classi",
+        "Sospensione fino a 20 gg/anno",
+        "Upgrade a Open: +€55/mese"
+      ]
+    },
+    {
+      "id": "aqua",
+      "nome": "Aqua",
+      "sottotitolo": "Piscina + Wellness",
+      "descrizione": "Accesso illimitato alla piscina semi-olimpionica con tutti i corsi inclusi, sauna e area wellness. Pensato per chi ama il nuoto e il relax. Comprende le classi di acquagym e acqua toning. Possibile upgrade al piano Open con supplemento.",
+      "prezzoMensile": 70,
+      "prezzoAnnuale": 620,
+      "scontoAnnuale": 26,
+      "tipoPrezzo": "persona",
+      "highlight": false,
+      "features": [
+        "Piscina 25 m illimitata (nuoto libero)",
+        "Corsi acquagym e acqua toning",
+        "Sauna e area relax",
+        "Spogliatoi, docce, armadietti",
+        "Accesso yoga 2 classi/settimana",
+        "Sospensione fino a 20 gg/anno"
+      ]
+    },
+    {
+      "id": "family",
+      "nome": "Family",
+      "sottotitolo": "Massimo 4 componenti, tutto incluso",
+      "descrizione": "Piano Open per tutta la famiglia: fino a 4 persone dello stesso nucleo familiare con accesso completo a tutte le attività. Bambini fino a 10 anni entrano gratuitamente nelle aree dedicate. Il piano migliore per famiglia attiva.",
+      "prezzoMensile": 280,
+      "prezzoAnnuale": 2520,
+      "scontoAnnuale": 25,
+      "tipoPrezzo": "nucleo familiare (max 4)",
+      "highlight": true,
+      "features": [
+        "Tutto il piano Open per max 4 persone",
+        "Kids Zone gratuita (0–10 anni)",
+        "Corsi bambini inclusi (nuoto, minibasket)",
+        "Priorità prenotazioni campi",
+        "Inviti a eventi family del centro",
+        "Sospensione fino a 40 gg/anno",
+        "Consulenza nutrizionale 1 sessione/anno"
+      ]
+    },
+    {
+      "id": "daily",
+      "nome": "Daily Pass",
+      "sottotitolo": "Accesso singolo o carnet 10",
+      "descrizione": "Perfetto per chi si allena occasionalmente o vuole provare il centro prima di abbonarsi. Il carnet da 10 ingressi non ha scadenza e offre accesso a palestra, piscina o una sessione a scelta tra spinning, yoga e pilates.",
+      "prezzoGiornaliero": 18,
+      "prezzoCarnet10": 100,
+      "tipoPrezzo": "accesso singolo",
+      "highlight": false,
+      "features": [
+        "Accesso a palestra o piscina (a scelta)",
+        "O 1 classe a scelta (spinning/yoga/pilates)",
+        "Spogliatoi e docce inclusi",
+        "Carnet 10 ingressi: €100 (nessuna scadenza)",
+        "Acquistabile in reception o online",
+        "Convertibile in abbonamento mensile"
+      ]
+    }
+  ]
+}

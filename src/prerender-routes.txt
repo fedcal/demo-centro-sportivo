@@ -1,0 +1,5 @@
+/
+/attivita
+/abbonamenti
+/staff
+/prenota

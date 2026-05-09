@@ -1,0 +1,53 @@
+{
+  "ragioneSociale": "Polisport Center S.r.l.",
+  "nomeCommerciale": "Polisport Center",
+  "tagline": "Centro polivalente — fitness, piscina, sport di squadra dal 1998",
+  "fondazione": 1998,
+  "indirizzo": {
+    "via": "Via dello Stadio 145",
+    "citta": "Bologna",
+    "zona": "Bologna Est",
+    "provincia": "BO",
+    "cap": "40138",
+    "regione": "Emilia-Romagna",
+    "paese": "Italia",
+    "lat": 44.5074,
+    "lng": 11.3768
+  },
+  "contatti": {
+    "telefono": "+39 051 742 0180",
+    "email": "info@polisportcenter.it",
+    "emailPrenotazioni": "prenotazioni@polisportcenter.it",
+    "social": {
+      "instagram": "https://www.instagram.com/polisportcenter/",
+      "facebook": "https://www.facebook.com/polisportcenter/"
+    }
+  },
+  "partitaIva": "IT04218760379",
+  "codiceFiscale": "04218760379",
+  "affiliazioni": ["FIPAV", "FIT", "FIN", "FIP", "CONI", "CSI"],
+  "orariApertura": {
+    "lunerdiVenerdi": "6:30–23:00",
+    "sabato": "8:00–21:00",
+    "domenica": "8:00–21:00",
+    "festivita": "9:00–18:00"
+  },
+  "servizi": {
+    "parcheggio": true,
+    "postiParcheggio": 60,
+    "parcheggioGratuito": true,
+    "accessibileDisabili": true,
+    "docce": true,
+    "spogliatoi": "separati uomo/donna",
+    "kidsZone": true,
+    "barInterno": true,
+    "wifiGratuito": true,
+    "armadietti": true,
+    "armadiettoCosto": "incluso nell'abbonamento"
+  },
+  "metaSeo": {
+    "title": "Polisport Center Bologna — Fitness, Piscina, Sport di Squadra dal 1998",
+    "description": "Centro polisportivo a Bologna Est: palestra 3000m², piscina semi-olimpionica, calcio a 5, tennis, padel, basket, yoga e spinning. 1500 soci, 8 attività.",
+    "keywords": ["palestra bologna", "piscina bologna est", "centro sportivo bologna", "padel bologna", "tennis bologna", "calcio 5 bologna", "yoga bologna", "abbonamento palestra"]
+  }
+}
